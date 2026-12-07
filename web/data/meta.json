@@ -77,20 +77,20 @@
     "barcelona": 0
   },
   "idealistaListings": {
-    "total": 3316,
+    "total": 3299,
     "counts": {
-      "zaragoza_sale": 100,
-      "madrid_rent": 627,
-      "zaragoza_rent": 150,
-      "málaga_sale": 150,
-      "valència_sale": 150,
       "málaga_rent": 150,
-      "madrid_sale": 651,
-      "barcelona_sale": 443,
-      "sevilla_sale": 150,
+      "madrid_rent": 611,
+      "zaragoza_rent": 150,
       "sevilla_rent": 150,
+      "málaga_sale": 150,
+      "barcelona_sale": 440,
+      "sevilla_sale": 150,
+      "madrid_sale": 605,
       "barcelona_rent": 445,
-      "valència_rent": 150
+      "valència_sale": 148,
+      "valència_rent": 150,
+      "zaragoza_sale": 150
     },
     "operation": [
       "sale",
